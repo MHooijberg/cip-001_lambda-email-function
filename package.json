@@ -2,6 +2,7 @@
   "name": "lambda_email_function",
   "version": "1.0.0",
   "description": "CIP-001 module providing a lightweight, serverless backend built with AWS Lambda and API Gateway to process website contact form requests and send messages through Amazon SES. Designed for simplicity, scalability, and near-zero cost operation.",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
